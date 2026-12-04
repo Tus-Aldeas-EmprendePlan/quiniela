@@ -14,7 +14,7 @@
    "p1": 41,
    "pX": 26,
    "p2": 33,
-   "publico": null,
+   "publico": "1 53% · X 27% · 2 20%",
    "nota": "El Racing (7º) es más fuerte en casa, pero viene de caer en Copa y el Depor ganó a mitad de semana. Partido abierto: mejor cubrir local y visitante.",
    "sugerido": "12",
    "confianza": "baja"
@@ -26,7 +26,7 @@
    "p1": 53,
    "pX": 25,
    "p2": 22,
-   "publico": null,
+   "publico": "1 66% · X 22% · 2 12%",
    "nota": "El Levante es penúltimo y lleva una racha muy mala, con varias bajas en defensa. El Rayo es favorito en Vallecas.",
    "sugerido": "1",
    "confianza": "media"
@@ -38,7 +38,7 @@
    "p1": 54,
    "pX": 22,
    "p2": 24,
-   "publico": null,
+   "publico": "1 61% · X 23% · 2 16%",
    "nota": "La Real llega agotada: tres partidos en una semana y cuatro derrotas seguidas (0-4 ante el Madrid el miércoles). El Villarreal está en buena racha.",
    "sugerido": "1",
    "confianza": "media"
@@ -50,7 +50,7 @@
    "p1": 83,
    "pX": 11,
    "p2": 6,
-   "publico": null,
+   "publico": "1 88% · X 7% · 2 5%",
    "nota": "El Barça es líder y gana todo; el Celta lleva cuatro derrotas seguidas y le eliminó un equipo modesto en Copa. Fijo claro.",
    "sugerido": "1",
    "confianza": "alta"
@@ -62,7 +62,7 @@
    "p1": 46,
    "pX": 27,
    "p2": 27,
-   "publico": null,
+   "publico": "1 64% · X 24% · 2 12%",
    "nota": "Osasuna es algo mejor y juega en casa, pero el Elche (19º) empata mucho y los dos últimos duelos acabaron 0-0 y 1-1.",
    "sugerido": "1X",
    "confianza": "baja"
@@ -74,7 +74,7 @@
    "p1": 20,
    "pX": 21,
    "p2": 59,
-   "publico": null,
+   "publico": "1 12% · X 14% · 2 74%",
    "nota": "El Madrid es favorito aunque juega su tercer partido en una semana. El Athletic, sin Guruzeta ni Ruiz de Galarreta, es fuerte en San Mamés: posible sorpresa.",
    "sugerido": "2",
    "confianza": "media"
@@ -86,7 +86,7 @@
    "p1": 38,
    "pX": 32,
    "p2": 30,
-   "publico": null,
+   "publico": "1 33% · X 38% · 2 29%",
    "nota": "Duelo entre dos equipos de abajo empatados a 13 puntos. Es el partido más igualado de la jornada; el empate tiene muchas papeletas.",
    "sugerido": "1X",
    "confianza": "baja"
@@ -98,7 +98,7 @@
    "p1": 57,
    "pX": 22,
    "p2": 21,
-   "publico": null,
+   "publico": "1 69% · X 19% · 2 12%",
    "nota": "El Atlético perdió en el Camp Nou pero en casa es muy fiable. El Betis (4º) viene de jugar Copa y de perder con el Rayo.",
    "sugerido": "1",
    "confianza": "media"
@@ -110,7 +110,7 @@
    "p1": 52,
    "pX": 27,
    "p2": 21,
-   "publico": null,
+   "publico": "1 70% · X 19% · 2 11%",
    "nota": "El Burgos (6º) es favorito en casa ante un Cádiz que está en descenso, aunque el Burgos perdió 3-0 en Eibar la última jornada. Pocos datos de bajas.",
    "sugerido": "1X",
    "confianza": "media"
@@ -122,7 +122,7 @@
    "p1": 56,
    "pX": 25,
    "p2": 19,
-   "publico": null,
+   "publico": "1 43% · X 31% · 2 26%",
    "nota": "Choque de los dos primeros: el Castellón es muy fuerte en casa y las casas lo ven favorito, aunque el Almería (líder) lleva cinco partidos sin perder.",
    "sugerido": "1",
    "confianza": "media"
@@ -134,7 +134,7 @@
    "p1": 35,
    "pX": 28,
    "p2": 37,
-   "publico": null,
+   "publico": "1 21% · X 25% · 2 54%",
    "nota": "El Ceuta es colista y lo pierde todo, pero las casas ven el partido muy igualado. El Albacete llega en buena racha. Pocos datos: prudencia.",
    "sugerido": "12",
    "confianza": "baja"
@@ -146,7 +146,7 @@
    "p1": 53,
    "pX": 24,
    "p2": 23,
-   "publico": null,
+   "publico": "1 46% · X 30% · 2 24%",
    "nota": "El Córdoba marca mucho y está invicto en sus últimos cinco; en casa es favorito ante un Las Palmas que también llega bien.",
    "sugerido": "1",
    "confianza": "media"
@@ -158,7 +158,7 @@
    "p1": 38,
    "pX": 29,
    "p2": 33,
-   "publico": null,
+   "publico": "1 24% · X 31% · 2 45%",
    "nota": "El Sabadell empata mucho y el Eibar (5º) llega mejor. Partido muy abierto; las casas dan ligera ventaja al local.",
    "sugerido": "12",
    "confianza": "baja"
@@ -170,7 +170,7 @@
    "p1": 33,
    "pX": 29,
    "p2": 38,
-   "publico": null,
+   "publico": "1 35% · X 28% · 2 37%",
    "nota": "El Granada (3º) llega mejor y el Sporting lleva tres derrotas en cuatro partidos. Sin cuotas fiables: lo dejamos abierto con doble.",
    "sugerido": "12",
    "confianza": "baja"
@@ -212,5 +212,6 @@
  "id": "2026-27_J15",
  "resultados": null,
  "plenoRes": null,
- "premios": null
+ "premios": null,
+ "publicoActualizado": "2026-12-04T07:53"
 }
