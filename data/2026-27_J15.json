@@ -210,9 +210,34 @@
  ],
  "generado": "2026-12-03",
  "id": "2026-27_J15",
- "resultados": null,
- "plenoRes": null,
- "premios": null,
+ "resultados": [
+  "2",
+  "1",
+  "1",
+  "1",
+  "1",
+  "X",
+  "2",
+  "2",
+  "1",
+  "1",
+  "X",
+  "1",
+  "X",
+  "X"
+ ],
+ "plenoRes": {
+  "l": "M",
+  "v": "1"
+ },
+ "premios": {
+  "15": 0.0,
+  "14": 0.0,
+  "13": 3080.41,
+  "12": 185.31,
+  "11": 20.38,
+  "10": 4.41
+ },
  "publicoActualizado": "2026-12-05T01:56",
  "estimacion": {
   "recaudacion": 3162557.25,

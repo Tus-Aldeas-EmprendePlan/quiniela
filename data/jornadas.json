@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-07",
  "jornadas": [
   {
    "id": "2026-27_J10",
@@ -47,7 +47,7 @@
    "jornada": 15,
    "jornadaOficial": 27,
    "fecha": "2026-12-06",
-   "conResultados": false
+   "conResultados": true
   }
  ]
 }
