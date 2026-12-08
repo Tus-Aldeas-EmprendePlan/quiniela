@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "jornadas": [
   {
    "id": "2026-27_J10",
@@ -48,6 +48,22 @@
    "jornadaOficial": 27,
    "fecha": "2026-12-06",
    "conResultados": true
+  },
+  {
+   "id": "2026-27_J16",
+   "temporada": "2026/27",
+   "jornada": 16,
+   "jornadaOficial": 29,
+   "fecha": "2026-12-13",
+   "conResultados": false
+  },
+  {
+   "id": "2026-27_J17",
+   "temporada": "2026/27",
+   "jornada": 17,
+   "jornadaOficial": 31,
+   "fecha": "2026-12-20",
+   "conResultados": false
   }
  ]
 }
