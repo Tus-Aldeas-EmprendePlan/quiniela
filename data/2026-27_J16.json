@@ -27,7 +27,7 @@
    "pX": 23,
    "p2": 20,
    "publico": null,
-   "nota": "El Villarreal (7º) gana todo últimamente, cinco victorias seguidas. El Rayo (13º) compite, así que el empate es el principal riesgo.",
+   "nota": "El Villarreal (7º) gana todo últimamente: cinco victorias seguidas en Liga y 4-2 el martes en Champions. El Rayo (13º) compite, así que el empate es el principal riesgo.",
    "sugerido": "1",
    "confianza": "media"
   },
@@ -35,11 +35,11 @@
    "local": "Málaga",
    "visitante": "Barcelona",
    "hora": "2026-12-12 18:30",
-   "p1": 7,
-   "pX": 10,
+   "p1": 6,
+   "pX": 11,
    "p2": 83,
    "publico": null,
-   "nota": "El colista Málaga (5 puntos) recibe al líder, que encadena cinco victorias. Barcelona clarísimo favorito.",
+   "nota": "El colista Málaga acaba de cambiar de entrenador y recibe al líder. Al Barça le faltan Lamine Yamal, Pedri y De Jong, pero sigue siendo clarísimo favorito.",
    "sugerido": "2",
    "confianza": "alta"
   },
@@ -51,7 +51,7 @@
    "pX": 18,
    "p2": 16,
    "publico": null,
-   "nota": "El Betis (4º) es muy fuerte este año y el Racing (10º) viene de perder sus dos últimos partidos. Favorito el local.",
+   "nota": "El Betis (4º) es muy fuerte este año, aunque el miércoles jugó en Champions (0-0 con el Como). El Racing (10º) viene de perder sus dos últimos partidos. Favorito el local.",
    "sugerido": "1",
    "confianza": "alta"
   },
@@ -59,11 +59,11 @@
    "local": "At. Madrid",
    "visitante": "Valencia",
    "hora": "2026-12-13 14:00",
-   "p1": 70,
-   "pX": 19,
-   "p2": 11,
+   "p1": 68,
+   "pX": 20,
+   "p2": 12,
    "publico": null,
-   "nota": "El Atlético (3º) marca mucho en casa y el Valencia (15º) apenas suma fuera. Victoria local bastante probable.",
+   "nota": "El Atlético (3º) marca mucho en casa y el Valencia (15º) apenas suma fuera. Ojo al cansancio: empató el miércoles en Eindhoven (Champions) y juega el domingo a las 14:00.",
    "sugerido": "1",
    "confianza": "alta"
   },
@@ -182,9 +182,9 @@
   "hora": "2026-12-13 21:00",
   "l": "2",
   "v": "0",
-  "nota": "El Real Madrid (2º) es clarísimo favorito en el Bernabéu ante un Osasuna (11º) que llega en buena racha pero sufre mucho fuera de casa. El 2-0 es el marcador más probable."
+  "nota": "El Real Madrid (2º) llega lanzado tras ganar 2-4 en Londres al Arsenal y es clarísimo favorito en el Bernabéu ante un Osasuna (11º) que sufre mucho fuera de casa. El 2-0 es el marcador más probable."
  },
- "resumen": "7 fijos y 7 dobles, colocados donde el segundo signo aporta más probabilidad. Probabilidad estimada de que los 14 resultados caigan dentro del boleto: 1,01 %.",
+ "resumen": "7 fijos y 7 dobles, colocados donde el segundo signo aporta más probabilidad. Probabilidad estimada de que los 14 resultados caigan dentro del boleto: 0,98 %.",
  "fuentes": [
   "https://www.quinielafutbol.info/proximas-jornadas-de-la-quiniela.html",
   "https://www.eduardolosilla.es/quiniela/ayudas/proximas",
@@ -203,9 +203,13 @@
   "https://www.kickoff.co.uk/spanish-la-liga-2-predictions-stats-odds/cordoba-vs-castellon/",
   "https://www.kickoff.co.uk/spanish-la-liga-2-predictions-stats-odds/mallorca-vs-burgos/",
   "https://ligaf.es/partido/rcd-espanyol-femenino/madrid-cf-femenino/202621366/detalle",
-  "https://www.laliga.com/es-FR/partido/temporada-2026-2027-liga-femenina-deportivo-alaves-real-madrid-cf-14"
+  "https://www.laliga.com/es-FR/partido/temporada-2026-2027-liga-femenina-deportivo-alaves-real-madrid-cf-14",
+  "https://news.bet365.nl/nl-nl/article/malaga-fc-barcelona-in-laliga-blessures-opstellingen-tv-gids-vorm-h2h-voorspellingen-en-meer/2026120913033037457",
+  "https://www.futbolfantasy.com/laliga/noticias/156972-posibles-alineaciones-y-previa-fantasy-del-malaga-barcelona",
+  "https://apuestasonline.net/pronosticos/malaga-barcelona-121226/",
+  "https://www.elperiodicodeceuta.es/resultados-champions-league-jornada-6-2026-27/"
  ],
- "generado": "2026-12-09",
+ "generado": "2026-12-10",
  "id": "2026-27_J16",
  "resultados": null,
  "plenoRes": null,
