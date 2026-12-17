@@ -14,7 +14,7 @@
    "p1": 61,
    "pX": 22,
    "p2": 17,
-   "publico": null,
+   "publico": "1 65% · X 22% · 2 13%",
    "nota": "El Sevilla (5º) es claro favorito en casa ante un Racing (10º) que llega con varias bajas. El Sevilla jugó Copa el martes, pero tiene tiempo de recuperar.",
    "sugerido": "1",
    "confianza": "alta"
@@ -26,7 +26,7 @@
    "p1": 43,
    "pX": 29,
    "p2": 28,
-   "publico": null,
+   "publico": "1 51% · X 33% · 2 16%",
    "nota": "Partido parejo entre vecinos de la zona baja (Valencia 15º, Espanyol 13º). El Espanyol empata muchísimo y el Valencia se ha animado (3-0 en Getafe): local o empate.",
    "sugerido": "1X",
    "confianza": "baja"
@@ -38,7 +38,7 @@
    "p1": 31,
    "pX": 27,
    "p2": 42,
-   "publico": null,
+   "publico": "1 22% · X 31% · 2 47%",
    "nota": "El Villarreal (8º) lleva seis victorias seguidas y es algo favorito, aunque Osasuna (12º) es duro en El Sadar. Casi cualquier cosa puede pasar.",
    "sugerido": "12",
    "confianza": "baja"
@@ -50,7 +50,7 @@
    "p1": 82,
    "pX": 12,
    "p2": 6,
-   "publico": null,
+   "publico": "1 85% · X 9% · 2 6%",
    "nota": "El Barça (1º, 16 victorias en 17 partidos) es favoritísimo. La Real (6º) ha perdido sus tres últimos partidos fuera de casa.",
    "sugerido": "1",
    "confianza": "alta"
@@ -62,7 +62,7 @@
    "p1": 60,
    "pX": 23,
    "p2": 17,
-   "publico": null,
+   "publico": "1 71% · X 16% · 2 13%",
    "nota": "El Rayo (14º) recibe al colista: el Málaga no ha ganado ni un partido de Liga y tiene la enfermería llena (seis lesionados y un sancionado).",
    "sugerido": "1",
    "confianza": "alta"
@@ -74,7 +74,7 @@
    "p1": 26,
    "pX": 27,
    "p2": 47,
-   "publico": null,
+   "publico": "1 13% · X 21% · 2 66%",
    "nota": "El Atlético (3º) es muy bueno a domicilio, pero llega con bajas en ataque: Julián Álvarez (golpe en el pie) y Baena, lesionado hasta 2027. El Celta (16º) también tiene ausencias, aunque llega más descansado: ojo al empate.",
    "sugerido": "2",
    "confianza": "baja"
@@ -86,7 +86,7 @@
    "p1": 53,
    "pX": 26,
    "p2": 21,
-   "publico": null,
+   "publico": "1 65% · X 24% · 2 11%",
    "nota": "El Alavés (9º) es fuerte en casa y el Elche (19º) llega con muchas bajas (dos sancionados y cuatro lesionados). El Alavés juega Copa el miércoles.",
    "sugerido": "1",
    "confianza": "media"
@@ -98,7 +98,7 @@
    "p1": 12,
    "pX": 17,
    "p2": 71,
-   "publico": null,
+   "publico": "1 8% · X 10% · 2 82%",
    "nota": "El Real Madrid (2º) es gran favorito en Riazor, aunque juega Copa el jueves y puede rotar algo. El Depor tiene un sancionado y dos lesionados.",
    "sugerido": "2",
    "confianza": "alta"
@@ -110,7 +110,7 @@
    "p1": 35,
    "pX": 29,
    "p2": 36,
-   "publico": null,
+   "publico": "1 34% · X 35% · 2 31%",
    "nota": "Duelo de equipos de arriba (Burgos 6º, Girona 4º) muy igualado. Las casas ven algo mejor al Girona; el Burgos es irregular en casa.",
    "sugerido": "12",
    "confianza": "baja"
@@ -122,7 +122,7 @@
    "p1": 66,
    "pX": 21,
    "p2": 13,
-   "publico": null,
+   "publico": "1 67% · X 21% · 2 12%",
    "nota": "El líder Castellón gana casi siempre en su campo (cuatro victorias seguidas) y el Granada (3º) apenas gana últimamente. Pocos datos de bajas.",
    "sugerido": "1",
    "confianza": "alta"
@@ -134,7 +134,7 @@
    "p1": 25,
    "pX": 28,
    "p2": 47,
-   "publico": null,
+   "publico": "1 16% · X 23% · 2 61%",
    "nota": "El Ceuta es colista con solo 7 puntos y el Eibar (7º) es favorito, aunque tampoco llega fino. Pocos datos de bajas: prudencia.",
    "sugerido": "X2",
    "confianza": "baja"
@@ -146,7 +146,7 @@
    "p1": 46,
    "pX": 30,
    "p2": 24,
-   "publico": null,
+   "publico": "1 31% · X 35% · 2 34%",
    "nota": "El Sabadell (14º) lleva cinco empates seguidos en casa y Las Palmas (9º) no tendrá a Recoba (sancionado). Local o empate.",
    "sugerido": "1X",
    "confianza": "baja"
@@ -158,7 +158,7 @@
    "p1": 46,
    "pX": 29,
    "p2": 25,
-   "publico": null,
+   "publico": "1 60% · X 27% · 2 13%",
    "nota": "Partido abierto: el Sporting (12º) no gana desde hace cinco jornadas, pero las casas lo ven algo favorito ante un Leganés (16º) que ha mejorado.",
    "sugerido": "1X",
    "confianza": "baja"
@@ -170,7 +170,7 @@
    "p1": 44,
    "pX": 30,
    "p2": 26,
-   "publico": null,
+   "publico": "1 42% · X 34% · 2 24%",
    "nota": "Tenerife (13º) y Oviedo (11º) están casi empatados. El Oviedo solo ha ganado uno de sus cinco últimos partidos; ligera ventaja local.",
    "sugerido": "1X",
    "confianza": "baja"
@@ -221,5 +221,6 @@
  "id": "2026-27_J17",
  "resultados": null,
  "plenoRes": null,
- "premios": null
+ "premios": null,
+ "publicoActualizado": "2026-12-17T16:23"
 }
