@@ -11,8 +11,8 @@
    "local": "Sevilla",
    "visitante": "Racing de Santander",
    "hora": "2026-12-19 14:00",
-   "p1": 61,
-   "pX": 22,
+   "p1": 63,
+   "pX": 20,
    "p2": 17,
    "publico": "1 67% · X 21% · 2 12%",
    "nota": "El Sevilla (5º) es claro favorito en casa ante un Racing (10º) que llega con varias bajas. El Sevilla jugó Copa el martes, pero tiene tiempo de recuperar.",
@@ -39,7 +39,7 @@
    "pX": 27,
    "p2": 42,
    "publico": "1 20% · X 31% · 2 49%",
-   "nota": "El Villarreal (8º) lleva seis victorias seguidas y es algo favorito, aunque Osasuna (12º) es duro en El Sadar. Casi cualquier cosa puede pasar.",
+   "nota": "El Villarreal (8º) lleva seis victorias seguidas y es algo favorito, aunque Osasuna (12º) es duro en El Sadar y espera a Aimar Oroz, en duda por fiebre. Casi cualquier cosa puede pasar.",
    "sugerido": "12",
    "confianza": "baja"
   },
@@ -184,7 +184,7 @@
   "v": "1",
   "nota": "El Athletic (7º) es algo favorito en San Mamés según los mercados, pero el Betis (4º) llega bien aunque con bajas (Antony, Ceballos, Lo Celso). Se espera un partido con goles: 2-1."
  },
- "resumen": "7 fijos y 7 dobles, colocados donde el segundo signo aporta más probabilidad. Probabilidad estimada de que los 14 resultados caigan dentro del boleto: 0,41 %.",
+ "resumen": "7 fijos y 7 dobles, colocados donde el segundo signo aporta más probabilidad. Probabilidad estimada de que los 14 resultados caigan dentro del boleto: 0,43 %.",
  "fuentes": [
   "https://www.quinielafutbol.info/proximas-jornadas-de-la-quiniela.html",
   "https://www.eduardolosilla.es/quiniela/ayudas/proximas",
@@ -216,9 +216,13 @@
   "https://www.wincomparator.com/predictions/sabadell-las-palmas-8586990/",
   "https://www.jornadaperfecta.com/segunda/sancionados/",
   "https://www.comuniate.com/noticias/39689/el-atletico-confirma-la-lesion-de-julian-alvarez",
-  "https://www.comuniate.com/partido/26/4/17/deportivo-real-madrid"
+  "https://www.comuniate.com/partido/26/4/17/deportivo-real-madrid",
+  "https://www.oddscalendar.com/football/spain/laliga/sevilla-vs-racing-santander/1570501",
+  "https://gidstats.com/es/futbol/la-liga/2026-12-19-1570501-sevilla-racing-santander/",
+  "https://www.comuniate.com/partido/26/7/17/osasuna-villarreal",
+  "https://www.comuniate.com/partido/26/10/17/valencia-espanyol"
  ],
- "generado": "2026-12-18",
+ "generado": "2026-12-19",
  "id": "2026-27_J17",
  "resultados": null,
  "plenoRes": null,
