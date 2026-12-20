@@ -737,7 +737,15 @@ function boletoVista(r0, compacto) {
     const est = estimarPremios(J0, r.resultados, r.pleno_res);
     if (est && est.cats) {
       const a = calcPremio(e, premiosPunto(est, "min")), b = calcPremio(e, premiosPunto(est, "max"));
-      if (b > 0) estBoleto = h("p", { class: "small" }, h("b", null, "Premio estimado: "), Math.abs(a - b) < 0.005 ? eur(a) : `${eur(Math.min(a, b))} – ${eur(Math.max(a, b))}`, h("span", { class: "muted" }, enDirecto ? " si acabara ahora" : " (orientativo)"));
+      // Desglose: cada columna con 10 o más aciertos cobra su premio, y se suman todas
+      const cuenta = {}; for (const x of e.hits) if (x >= 10) { const c = x === 14 && e.plenoOk ? "15" : String(x); cuenta[c] = (cuenta[c] || 0) + 1; }
+      const pz = (c, cual) => Number(est.cats[c] ? est.cats[c][cual] : 0) || 0;
+      const fmtCat = c => { const lo = pz(c, "min"), hi = pz(c, "max"); return Math.abs(hi - lo) < 0.005 ? eur(lo) : `${eur(Math.min(lo, hi))}–${eur(Math.max(lo, hi))}`; };
+      const partes = ["15", "14", "13", "12", "11", "10"].filter(c => cuenta[c]).map(c => `${cuenta[c]} ${cuenta[c] > 1 ? "columnas" : "columna"} de ${c === "15" ? "14 + pleno" : c} × ${fmtCat(c)}`);
+      const sinPremio10 = cuenta["10"] && pz("10", "max") < 0.005;
+      if (Object.keys(cuenta).length) estBoleto = h("div", { class: "stack", style: "gap:2px" },
+        h("p", { class: "small" }, h("b", null, "Premio estimado: "), Math.abs(a - b) < 0.005 ? eur(a) : `${eur(Math.min(a, b))} – ${eur(Math.max(a, b))}`, h("span", { class: "muted" }, (enDirecto ? " si acabara ahora" : " (orientativo)") + ", sumando todas las columnas con premio")),
+        h("p", { class: "small muted" }, partes.join(" + ") + "." + (sinPremio10 ? " Ahora mismo el premio de 10 aciertos no llegaría a 1,50 € y Loterías no lo pagaría." : "")));
     }
   }
   return h("div", { class: "stack" }, verBoleto ? g : null, ...resumenEscrutinio(r, e, enDirecto), estBoleto, toggleBoleto,
