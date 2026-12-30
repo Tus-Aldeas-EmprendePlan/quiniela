@@ -11,11 +11,11 @@
    "local": "Rayo Vallecano",
    "visitante": "Atlético de Madrid",
    "hora": "2027-01-02 14:00",
-   "p1": 22,
-   "pX": 24,
-   "p2": 54,
+   "p1": 23,
+   "pX": 26,
+   "p2": 51,
    "publico": "1 14% · X 18% · 2 68%",
-   "nota": "El Atlético (3º) es favorito en Vallecas, aunque llega con bajas importantes (Sørloth, Lookman, Hjulmand). El Rayo (11º) suele complicar a los grandes en su campo.",
+   "nota": "El Atlético es favorito, pero llega con bajas importantes (Baena, Hjulmand, Lookman y Sorloth) y en Vallecas siempre sufre. Doble X2 por si el Rayo araña un empate.",
    "sugerido": "2",
    "confianza": "media"
   },
@@ -184,7 +184,7 @@
   "v": "2",
   "nota": "El Barça es líder con récord de puntos y gran favorito, pero el derbi en Cornellà siempre se aprieta. Lo más probable, victoria azulgrana con algún gol del Espanyol: 1-2."
  },
- "resumen": "7 fijos y 7 dobles, colocados donde el segundo signo aporta más probabilidad. Probabilidad estimada de que los 14 resultados caigan dentro del boleto: 0,25 %.",
+ "resumen": "7 fijos y 7 dobles, colocados donde el segundo signo aporta más probabilidad. Probabilidad estimada de que los 14 resultados caigan dentro del boleto: 0,24 %.",
  "fuentes": [
   "https://www.quinielafutbol.info/proximas-jornadas-de-la-quiniela.html",
   "https://www.eduardolosilla.es/quiniela/ayudas/proximas",
@@ -207,9 +207,13 @@
   "https://www.kickoff.co.uk/spanish-la-liga-2-predictions-stats-odds/las-palmas-vs-tenerife/",
   "https://www.kickoff.co.uk/spanish-la-liga-2-predictions-stats-odds/real-oviedo-vs-castellon/",
   "https://gidstats.com/es/futbol/la-liga/2027-01-02-1570509-rayo-vallecano-atletico-madrid/",
-  "https://betbrothers.es/pronosticos-deportivos/pronostico-quiniela"
+  "https://betbrothers.es/pronosticos-deportivos/pronostico-quiniela",
+  "https://gidstats.com/es/futbol/la-liga/2027-01-03-1570504-celta-vigo-deportivo-la-coruna/",
+  "https://www.windrawwin.com/es/pronosticos/espana-la-liga/celta-vigo-v-la-corogne/881898/",
+  "https://www.comuniate.com/partido/5/18/rayo-vallecano-atletico",
+  "https://www.foresportia.com/es/pronostico/laliga/rayo-vallecano-atletico-de-madrid-2027-01-03/"
  ],
- "generado": "2026-12-28",
+ "generado": "2026-12-30",
  "id": "2026-27_J18",
  "resultados": null,
  "plenoRes": null,
